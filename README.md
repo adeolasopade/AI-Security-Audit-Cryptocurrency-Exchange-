@@ -1,10 +1,10 @@
 # AI Security Audit – CryptoVault Nigeria Limited (Cryptocurrency Exchange)
 
-*This project is inspired by real-world engagements; however, all documents have been independently recreated using synthetic data to reflect practical scenarios. No client materials are reproduced. All templates are either self-developed or open-sourced.*
+*This project reflects the type of work I support in real-world engagements. The documentation consolidates insights from that experience alongside my ongoing self-directed study. All materials use synthetic data—no client information is reproduced—and the templates are either self-developed or sourced from open-source resources.*
 
 ---
 
-Led an AI security [audit](https://drive.google.com/drive/folders/1PGc12zW_jy6mhySHoPvZCx0fdRK2fMsv?usp=sharing) for a cryptocurrency exchange operating high-risk AI systems (KYC verification, transaction monitoring, sentiment analysis). The assessment evaluated governance, model integrity, data security, and regulatory compliance against **ISO/IEC 42001:2023**, **NIST AI RMF**, and **Nigeria Data Protection Act** requirements to determine AI risk posture and regulatory readiness.
+Contributed to an AI security [audit](https://drive.google.com/drive/folders/1PGc12zW_jy6mhySHoPvZCx0fdRK2fMsv?usp=sharing) for a cryptocurrency exchange operating high-risk AI systems (KYC verification, transaction monitoring, sentiment analysis). The assessment evaluated governance, model integrity, data security, and regulatory compliance against **ISO/IEC 42001:2023**, **NIST AI RMF**, and **Nigeria Data Protection Act** requirements to determine AI risk posture and regulatory readiness.
 
 ---
 
